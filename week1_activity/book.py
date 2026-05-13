@@ -92,7 +92,11 @@ class LibraryEncoder(json.JSONEncoder):
         if isinstance(obj, datetime.datetime):
             return obj.isoformat()
         return super().default(obj)
-
+class BorrowRecord:
+    def __init__(self, user, book):
+        self.user = user
+        self.book = book
+        self.borrowed_at = datetime.datetime.now()
 
 
 bookone = Book(101, "The Great Gatsby", "F. Scott Fitzgerald", 1925)
