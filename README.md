@@ -1,1 +1,1 @@
-# class_activity
+# class_activities
